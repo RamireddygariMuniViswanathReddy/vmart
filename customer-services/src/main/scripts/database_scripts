@@ -1,0 +1,8 @@
+use ecom;
+show tables;
+select *from address;
+select * from customers;
+drop table customers;
+drop table address;
+CREATE TABLE address (address_id INT PRIMARY KEY AUTO_INCREMENT,address_type VARCHAR(255),street1 VARCHAR(255),street2 VARCHAR(255),city_or_town VARCHAR(255),district VARCHAR(255),state VARCHAR(255),country VARCHAR(255),pin_code INT,primary_address BOOLEAN,address_customer_id INT,FOREIGN KEY (address_customer_id) REFERENCES customers(id));
+CREATE TABLE customers (id INT PRIMARY KEY AUTO_INCREMENT,name VARCHAR(255),password VARCHAR(255),email VARCHAR(255),mobile_no VARCHAR(20) unique,gender VARCHAR(10),dob DATE,UNIQUE (email));

@@ -1,0 +1,13 @@
+C:\Users\muniv\veemart-app\catalog-services\src\main\java\com\veemart\app\CatalogServicesApplication.java
+C:\Users\muniv\veemart-app\catalog-services\src\main\java\com\veemart\app\config\WebConfig.java
+C:\Users\muniv\veemart-app\catalog-services\src\main\java\com\veemart\app\controller\CatalogController.java
+C:\Users\muniv\veemart-app\catalog-services\src\main\java\com\veemart\app\controller\ProductController.java
+C:\Users\muniv\veemart-app\catalog-services\src\main\java\com\veemart\app\dto\CatalogDto.java
+C:\Users\muniv\veemart-app\catalog-services\src\main\java\com\veemart\app\dto\ProductDto.java
+C:\Users\muniv\veemart-app\catalog-services\src\main\java\com\veemart\app\entity\CatalogEntity.java
+C:\Users\muniv\veemart-app\catalog-services\src\main\java\com\veemart\app\entity\ProductEntity.java
+C:\Users\muniv\veemart-app\catalog-services\src\main\java\com\veemart\app\mapper\Mapper.java
+C:\Users\muniv\veemart-app\catalog-services\src\main\java\com\veemart\app\repository\CatalogRepository.java
+C:\Users\muniv\veemart-app\catalog-services\src\main\java\com\veemart\app\repository\ProductRepository.java
+C:\Users\muniv\veemart-app\catalog-services\src\main\java\com\veemart\app\service\CatalogService.java
+C:\Users\muniv\veemart-app\catalog-services\src\main\java\com\veemart\app\service\ProductService.java
